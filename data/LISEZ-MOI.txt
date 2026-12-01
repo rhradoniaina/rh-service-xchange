@@ -1,0 +1,3 @@
+Base partagee de RH SERVICE X-CHANGE.
+Le serveur (DEMARRER-SERVEUR.bat) cree ici db_rh_service.json et db_rh_service.journal.
+Sauvegardez ce dossier chaque semaine (cle USB). Ne modifiez pas ces fichiers a la main.

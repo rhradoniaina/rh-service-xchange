@@ -1,0 +1,163 @@
+﻿RH SERVICE X-CHANGE — version 1.7.0 (30 novembre 2026)
+=========================================================
+
+Application de caisse des points de vente RH Service : espèces en Ariary,
+Mobile Money (MVola, Orange Money, Airtel Money, Speed, 2toi, E-Recharge),
+pointage du personnel, registre des transactions et supervision du gérant.
+100 % sur l'ordinateur, sans Internet. Français / Malagasy.
+
+
+1. DÉMARRAGE RAPIDE (application Windows, recommandé)
+-----------------------------------------------------
+1. Double-cliquez  SETUP\RH-SERVICE-XCHANGE-Setup-1.7.0.exe
+   Si Windows affiche « Windows a protégé votre ordinateur » :
+   « Informations complémentaires » puis « Exécuter quand même ».
+2. Répondez Oui aux questions (installation, reprise d'une ancienne base,
+   démarrage automatique avec Windows, lancement).
+3. Double-cliquez l'icône « RH SERVICE X-CHANGE » du Bureau : l'application
+   s'ouvre dans le navigateur à l'adresse  http://localhost:8001/index.html
+4. LE GÉRANT, UNE SEULE FOIS : ouvrez
+   http://localhost:8001/sys-admin-setup-rh789.html  et créez le compte
+   Administrateur (gardez cette adresse pour vous).
+5. Les agents cliquent « Créer mon compte » (fiche + photo) ; le gérant
+   les approuve dans la Supervision.
+
+Configuration requise : Windows 10 ou 11, 64 bits. Rien d'autre à installer.
+Aucun droit administrateur nécessaire.
+
+
+2. LES TROIS FAÇONS D'UTILISER L'APPLICATION
+--------------------------------------------
+A. Application Windows (SETUP\...Setup-1.7.0.exe) — RECOMMANDÉ
+   Une base partagée par tous les navigateurs de l'ordinateur.
+   Application : %LOCALAPPDATA%\Programs\RH SERVICE X-CHANGE
+   Données     : %LOCALAPPDATA%\RH SERVICE X-CHANGE\data
+
+B. Serveur Python (ancienne méthode)
+   Installez Python 3 (python.org, cochez « Add python.exe to PATH »),
+   double-cliquez DEMARRER-SERVEUR.bat et LAISSEZ LA FENÊTRE NOIRE OUVERTE.
+   Données : dossier data\ de ce dossier.
+
+C. Pages seules, sans serveur
+   Ouvrez index.html ou APPLICATION\RH-SERVICE-XCHANGE.html avec Chrome ou
+   Edge. Les données restent dans CE navigateur uniquement.
+
+
+3. LA JOURNÉE TYPE
+------------------
+GÉRANT, le matin
+  Supervision > « Compte du matin — dispatch et suivi » > Préparer un
+  dispatch : billets remis + soldes Mobile Money > Dispatcher.
+
+AGENT, le matin
+  1. Connexion, START (choix du point de vente, définitif pour le shift).
+  2. « Charger le compte dispatché » (ou « Reprendre hier soir »).
+  3. Comptez les billets et vérifiez les soldes (côté Matin).
+  4. Tableau de bord : un écart > SIGNALER (poste par poste, avec motif) ;
+     tout est juste > VALIDER (un clic : le matin est verrouillé).
+  5. Pour corriger un matin validé : « Demander le déverrouillage » ;
+     le gérant clique « Déverrouiller » dans la Supervision.
+
+AGENT, pendant la journée
+  - Registre des transactions (11 colonnes) : date & heure, opérateur,
+    numéro, type, cible, modalité, montant, frais (automatiques),
+    commission, références (Trans ID), saisi par / remarque.
+  - Simulateur au guichet : frais exacts, « Capital tout inclus »
+    (montant net + frais = capital du client), Injecter dans le registre.
+  - Commissions & Dépenses > VÉRIFIER : contrôle de la caisse à tout
+    moment, sans clôturer.
+
+AGENT, le soir
+  1. Côté Soir : billets et soldes.
+  2. Commissions & Dépenses : dépenses, puis lecture de l'écart résiduel :
+       LE COMPTE EST BON (vert)   tout concorde
+       TSY AMPY 20 000 Ar (rouge) il manque de l'argent
+       Miohatra 20 000 Ar (vert)  il y a un surplus
+  3. Valider le bénéfice, puis Clôturer la journée (deux clics) :
+     la journée et le registre sont scellés, plus aucune modification.
+  4. Rapport de clôture (impression A4 ou PDF), puis FINISH.
+
+
+4. RÈGLES DE CALCUL
+-------------------
+Compte total      = espèces + soldes virtuels − fonds à déduire
+                    + vola any @ olona (± entraide entre PDV le soir)
+Écart de caisse   = compte total du soir − compte total du matin
+Écart résiduel    = écart de caisse − Σ (frais du PDV + commissions)
+                    (corrigé des bonus, dépenses et retrait du gérant)
+Frais à distance  : la part prélevée par l'opérateur est isolée ; seule
+                    la part du point de vente compte comme produit.
+
+
+5. DONNÉES, SAUVEGARDE, COUPURE DE COURANT
+------------------------------------------
+- Chaque saisie est écrite sur le disque avant d'être confirmée à l'écran.
+  Après une coupure JIRAMA, tout est retrouvé au redémarrage (le serveur
+  repart seul si le démarrage automatique est activé).
+- SAUVEGARDE CHAQUE SEMAINE sur clé USB :
+    menu Démarrer > RH SERVICE X-CHANGE > « Dossier des données » (copiez
+    tout le dossier), ou Panneau Admin > Exporter toute la base (ZIP).
+- La connexion est mémorisée 15 jours dans chaque navigateur.
+  Sur un ordinateur partagé, cliquez toujours « Déconnexion ».
+- Réglages (port, dossier des données) : rhx-config.json dans le dossier
+  de l'application. Arrêtez le serveur avant de le modifier.
+
+
+6. MISE À JOUR ET DÉSINSTALLATION
+---------------------------------
+- Mise à jour : lancez le nouveau Setup.exe ; données et réglages gardés.
+- Ancienne base Python (dossier rh-service-xchange\data) : l'installateur
+  la trouve et propose de la copier.
+- Données d'un navigateur sans serveur : Panneau Admin > Exporter toute
+  la base (ZIP) dans l'ancienne version, puis Sauvegarde > restaurer dans
+  l'application installée.
+- Désinstaller : Paramètres > Applications > RH SERVICE X-CHANGE.
+  Le dossier des données est CONSERVÉ.
+
+
+7. DÉPANNAGE
+------------
+« Impossible d'accéder au site »  > le serveur est arrêté : double-cliquez
+                                    l'icône du Bureau.
+« Port 8001 déjà utilisé »        > fermez l'autre programme ou changez
+                                    le port dans rhx-config.json.
+« Serveur injoignable — N en attente » > les saisies sont gardées ;
+                                    relancez le serveur.
+Compte du matin non modifiable    > il est validé : demandez le
+                                    déverrouillage au gérant.
+La journée ne se clôture pas      > validez d'abord le matin, puis le
+                                    bénéfice.
+Mot de passe oublié               > le gérant remet un mot de passe
+                                    provisoire (Panneau Admin).
+Journal technique du serveur      > data\serveur.log
+
+
+8. CONTENU DU DOSSIER
+---------------------
+SETUP\RH-SERVICE-XCHANGE-Setup-1.7.0.exe  installation Windows (tout inclus)
+index.html, *.html, assets\, media\       l'application web
+APPLICATION\RH-SERVICE-XCHANGE.html        l'application en un seul fichier
+version-serveur\                           version hébergeable, hors ligne (PWA)
+DEMARRER-SERVEUR.bat, serveur\             serveur local Python (ancienne méthode)
+data\                                      base de la méthode Python
+docs\GUIDE-UTILISATEUR.md                  guide d'utilisation détaillé
+CHANGELOG.md                               historique complet des versions
+code-source\                               code React + projet Windows (développeurs)
+
+
+9. NOUVEAUTÉS DE LA VERSION 1.7.0
+---------------------------------
+- Application Windows à installer (setup.exe), serveur local intégré.
+- Compte du matin : dispatch du gérant, VALIDER / SIGNALER en un clic,
+  verrouillage et déverrouillage, VÉRIFIER en cours de journée.
+- Écart résiduel : LE COMPTE EST BON / TSY AMPY / Miohatra ; frais
+  opérateur à distance isolés.
+- Registre en 11 colonnes, grille tarifaire officielle sans codes USSD,
+  simulateur « Capital tout inclus ».
+- Nouveau logo, Mentions légales & CGU, connexion mémorisée 15 jours,
+  journal d'audit enrichi.
+Historique complet : CHANGELOG.md
+
+
+Mentions légales & CGU : lien en bas du menu de l'application.
+© 2026 RH Service — usage interne.
