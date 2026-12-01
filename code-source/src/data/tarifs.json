@@ -1,0 +1,1189 @@
+{
+ "source": "Tarifs_Mobile_Money_Madagascar_RH_Service.xlsx",
+ "importedAt": "2026-11-30T10:33:37.866Z",
+ "operators": {
+  "MVola": {
+   "sheet": "MVola",
+   "services": [
+    {
+     "key": "transfert-mvola",
+     "label": "Transfert MVola",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-autres-operateurs",
+     "label": "Transfert Autres Opérateurs",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-non-abonne",
+     "label": "Transfert Non-Abonné",
+     "type": "Transfert"
+    },
+    {
+     "key": "retrait-cash-point",
+     "label": "Retrait Cash Point",
+     "type": "Retrait"
+    },
+    {
+     "key": "retrait-dab-bred",
+     "label": "Retrait DAB BRED",
+     "type": "Retrait"
+    }
+   ],
+   "roles": {
+    "transfer": "transfert-mvola",
+    "appli": null,
+    "retrait": "retrait-cash-point"
+   },
+   "computed": [
+    {
+     "label": "Transfert à Distance (Normal)",
+     "formula": null
+    },
+    {
+     "label": "Transfert à Distance (Limite Borne Haute)",
+     "formula": null
+    },
+    {
+     "label": "Maka Tsy Banga (Normal)",
+     "formula": null
+    },
+    {
+     "label": "Maka Tsy Banga à Distance (Borne Haute)",
+     "formula": null
+    }
+   ],
+   "rows": [
+    {
+     "min": 100,
+     "max": 1000,
+     "values": {
+      "transfert-mvola": 70,
+      "transfert-autres-operateurs": 200,
+      "transfert-non-abonne": 750,
+      "retrait-cash-point": 100,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 1001,
+     "max": 5000,
+     "values": {
+      "transfert-mvola": 70,
+      "transfert-autres-operateurs": 250,
+      "transfert-non-abonne": 750,
+      "retrait-cash-point": 150,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 5001,
+     "max": 10000,
+     "values": {
+      "transfert-mvola": 150,
+      "transfert-autres-operateurs": 500,
+      "transfert-non-abonne": 1400,
+      "retrait-cash-point": 275,
+      "retrait-dab-bred": 275
+     }
+    },
+    {
+     "min": 10001,
+     "max": 20000,
+     "values": {
+      "transfert-mvola": 250,
+      "transfert-autres-operateurs": 1000,
+      "transfert-non-abonne": 1800,
+      "retrait-cash-point": 550,
+      "retrait-dab-bred": 550
+     }
+    },
+    {
+     "min": 20001,
+     "max": 25000,
+     "values": {
+      "transfert-mvola": 250,
+      "transfert-autres-operateurs": 1000,
+      "transfert-non-abonne": 1800,
+      "retrait-cash-point": 650,
+      "retrait-dab-bred": 650
+     }
+    },
+    {
+     "min": 25001,
+     "max": 50000,
+     "values": {
+      "transfert-mvola": 500,
+      "transfert-autres-operateurs": 1500,
+      "transfert-non-abonne": 3800,
+      "retrait-cash-point": 1300,
+      "retrait-dab-bred": 1300
+     }
+    },
+    {
+     "min": 50001,
+     "max": 100000,
+     "values": {
+      "transfert-mvola": 1000,
+      "transfert-autres-operateurs": 2000,
+      "transfert-non-abonne": 4800,
+      "retrait-cash-point": 1900,
+      "retrait-dab-bred": 1900
+     }
+    },
+    {
+     "min": 100001,
+     "max": 250000,
+     "values": {
+      "transfert-mvola": 1900,
+      "transfert-autres-operateurs": 3500,
+      "transfert-non-abonne": 10000,
+      "retrait-cash-point": 3400,
+      "retrait-dab-bred": 3400
+     }
+    },
+    {
+     "min": 250001,
+     "max": 500000,
+     "values": {
+      "transfert-mvola": 1900,
+      "transfert-autres-operateurs": 5000,
+      "transfert-non-abonne": 15000,
+      "retrait-cash-point": 4700,
+      "retrait-dab-bred": 4700
+     }
+    },
+    {
+     "min": 500001,
+     "max": 1000000,
+     "values": {
+      "transfert-mvola": 3200,
+      "transfert-autres-operateurs": 8500,
+      "transfert-non-abonne": 20000,
+      "retrait-cash-point": 8800,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 1000001,
+     "max": 2000000,
+     "values": {
+      "transfert-mvola": 3800,
+      "transfert-autres-operateurs": 12000,
+      "transfert-non-abonne": 30000,
+      "retrait-cash-point": 14700,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 2000001,
+     "max": 3000000,
+     "values": {
+      "transfert-mvola": 5000,
+      "transfert-autres-operateurs": 14500,
+      "transfert-non-abonne": 40000,
+      "retrait-cash-point": 19600,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 3000001,
+     "max": 4000000,
+     "values": {
+      "transfert-mvola": 6300,
+      "transfert-autres-operateurs": 19500,
+      "transfert-non-abonne": 50000,
+      "retrait-cash-point": 24500,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 4000001,
+     "max": 5000000,
+     "values": {
+      "transfert-mvola": 7500,
+      "transfert-autres-operateurs": 24000,
+      "transfert-non-abonne": 60000,
+      "retrait-cash-point": 29400,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 5000001,
+     "max": 6000000,
+     "values": {
+      "transfert-mvola": 9400,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 34300,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 6000001,
+     "max": 7000000,
+     "values": {
+      "transfert-mvola": 10700,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 39200,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 7000001,
+     "max": 8000000,
+     "values": {
+      "transfert-mvola": 12500,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 44100,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 8000001,
+     "max": 9000000,
+     "values": {
+      "transfert-mvola": 14400,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 49000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 9000001,
+     "max": 10000000,
+     "values": {
+      "transfert-mvola": 15700,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 53900,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 10000001,
+     "max": 11000000,
+     "values": {
+      "transfert-mvola": 17500,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 59000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 11000001,
+     "max": 12000000,
+     "values": {
+      "transfert-mvola": 18800,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 64000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 12000001,
+     "max": 13000000,
+     "values": {
+      "transfert-mvola": 20000,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 69000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 13000001,
+     "max": 14000000,
+     "values": {
+      "transfert-mvola": 21300,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 74000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 14000001,
+     "max": 15000000,
+     "values": {
+      "transfert-mvola": 23200,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 79000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 15000001,
+     "max": 16000000,
+     "values": {
+      "transfert-mvola": 25000,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 84000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 16000001,
+     "max": 17000000,
+     "values": {
+      "transfert-mvola": 26300,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 89000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 17000001,
+     "max": 18000000,
+     "values": {
+      "transfert-mvola": 28200,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 94000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 18000001,
+     "max": 19000000,
+     "values": {
+      "transfert-mvola": 30000,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 98000,
+      "retrait-dab-bred": null
+     }
+    },
+    {
+     "min": 19000001,
+     "max": 20000000,
+     "values": {
+      "transfert-mvola": 31300,
+      "transfert-autres-operateurs": null,
+      "transfert-non-abonne": null,
+      "retrait-cash-point": 100000,
+      "retrait-dab-bred": null
+     }
+    }
+   ]
+  },
+  "Orange": {
+   "sheet": "Orange Money",
+   "services": [
+    {
+     "key": "retrait-cash-point",
+     "label": "Retrait Cash Point",
+     "type": "Retrait"
+    },
+    {
+     "key": "transfert-om",
+     "label": "Transfert OM",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-om-appli-50",
+     "label": "Transfert OM (Appli -50%)",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-autres-reseaux",
+     "label": "Transfert Autres Réseaux",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-microfinances",
+     "label": "Transfert Microfinances",
+     "type": "Transfert"
+    },
+    {
+     "key": "izycash-non-abonne",
+     "label": "IzyCash (Non-Abonné)",
+     "type": "Transfert"
+    }
+   ],
+   "roles": {
+    "transfer": "transfert-om",
+    "appli": "transfert-om-appli-50",
+    "retrait": "retrait-cash-point"
+   },
+   "computed": [
+    {
+     "label": "Transfert à Distance (Borne Haute)",
+     "formula": null
+    },
+    {
+     "label": "Maka Tsy Banga à Distance (Borne Haute)",
+     "formula": null
+    }
+   ],
+   "rows": [
+    {
+     "min": 100,
+     "max": 1000,
+     "values": {
+      "retrait-cash-point": 100,
+      "transfert-om": 65,
+      "transfert-om-appli-50": 35,
+      "transfert-autres-reseaux": 140,
+      "transfert-microfinances": 120,
+      "izycash-non-abonne": 200
+     }
+    },
+    {
+     "min": 1001,
+     "max": 5000,
+     "values": {
+      "retrait-cash-point": 150,
+      "transfert-om": 65,
+      "transfert-om-appli-50": 35,
+      "transfert-autres-reseaux": 140,
+      "transfert-microfinances": 120,
+      "izycash-non-abonne": 225
+     }
+    },
+    {
+     "min": 5001,
+     "max": 10000,
+     "values": {
+      "retrait-cash-point": 275,
+      "transfert-om": 150,
+      "transfert-om-appli-50": 75,
+      "transfert-autres-reseaux": 300,
+      "transfert-microfinances": 250,
+      "izycash-non-abonne": 450
+     }
+    },
+    {
+     "min": 10001,
+     "max": 20000,
+     "values": {
+      "retrait-cash-point": 550,
+      "transfert-om": 250,
+      "transfert-om-appli-50": 125,
+      "transfert-autres-reseaux": 500,
+      "transfert-microfinances": 400,
+      "izycash-non-abonne": 900
+     }
+    },
+    {
+     "min": 20001,
+     "max": 25000,
+     "values": {
+      "retrait-cash-point": 650,
+      "transfert-om": 250,
+      "transfert-om-appli-50": 125,
+      "transfert-autres-reseaux": 500,
+      "transfert-microfinances": 400,
+      "izycash-non-abonne": 900
+     }
+    },
+    {
+     "min": 25001,
+     "max": 50000,
+     "values": {
+      "retrait-cash-point": 1300,
+      "transfert-om": 500,
+      "transfert-om-appli-50": 250,
+      "transfert-autres-reseaux": 900,
+      "transfert-microfinances": 880,
+      "izycash-non-abonne": 1900
+     }
+    },
+    {
+     "min": 50001,
+     "max": 100000,
+     "values": {
+      "retrait-cash-point": 1900,
+      "transfert-om": 1000,
+      "transfert-om-appli-50": 500,
+      "transfert-autres-reseaux": 1400,
+      "transfert-microfinances": 1300,
+      "izycash-non-abonne": 2800
+     }
+    },
+    {
+     "min": 100001,
+     "max": 250000,
+     "values": {
+      "retrait-cash-point": 3400,
+      "transfert-om": 1900,
+      "transfert-om-appli-50": 950,
+      "transfert-autres-reseaux": 3000,
+      "transfert-microfinances": 3000,
+      "izycash-non-abonne": 5000
+     }
+    },
+    {
+     "min": 250001,
+     "max": 500000,
+     "values": {
+      "retrait-cash-point": 4700,
+      "transfert-om": 1900,
+      "transfert-om-appli-50": 950,
+      "transfert-autres-reseaux": 4500,
+      "transfert-microfinances": 4500,
+      "izycash-non-abonne": 6300
+     }
+    },
+    {
+     "min": 500001,
+     "max": 1000000,
+     "values": {
+      "retrait-cash-point": 8800,
+      "transfert-om": 3200,
+      "transfert-om-appli-50": 1600,
+      "transfert-autres-reseaux": 7200,
+      "transfert-microfinances": 6900,
+      "izycash-non-abonne": 11500
+     }
+    },
+    {
+     "min": 1000001,
+     "max": 2000000,
+     "values": {
+      "retrait-cash-point": 14700,
+      "transfert-om": 3800,
+      "transfert-om-appli-50": 1900,
+      "transfert-autres-reseaux": 11500,
+      "transfert-microfinances": 11500,
+      "izycash-non-abonne": 18000
+     }
+    },
+    {
+     "min": 2000001,
+     "max": 3000000,
+     "values": {
+      "retrait-cash-point": 19600,
+      "transfert-om": 5000,
+      "transfert-om-appli-50": 2500,
+      "transfert-autres-reseaux": 14000,
+      "transfert-microfinances": 14000,
+      "izycash-non-abonne": 23000
+     }
+    },
+    {
+     "min": 3000001,
+     "max": 4000000,
+     "values": {
+      "retrait-cash-point": 24500,
+      "transfert-om": 6300,
+      "transfert-om-appli-50": 3150,
+      "transfert-autres-reseaux": 17600,
+      "transfert-microfinances": 17600,
+      "izycash-non-abonne": 28000
+     }
+    },
+    {
+     "min": 4000001,
+     "max": 5000000,
+     "values": {
+      "retrait-cash-point": 29400,
+      "transfert-om": 7500,
+      "transfert-om-appli-50": 3750,
+      "transfert-autres-reseaux": 18600,
+      "transfert-microfinances": 18600,
+      "izycash-non-abonne": 33000
+     }
+    },
+    {
+     "min": 5000001,
+     "max": 6000000,
+     "values": {
+      "retrait-cash-point": 34300,
+      "transfert-om": 9400,
+      "transfert-om-appli-50": 4700,
+      "transfert-autres-reseaux": null,
+      "transfert-microfinances": 21000,
+      "izycash-non-abonne": 38000
+     }
+    },
+    {
+     "min": 6000001,
+     "max": 7000000,
+     "values": {
+      "retrait-cash-point": 39200,
+      "transfert-om": 10700,
+      "transfert-om-appli-50": 5350,
+      "transfert-autres-reseaux": null,
+      "transfert-microfinances": 24000,
+      "izycash-non-abonne": 43000
+     }
+    },
+    {
+     "min": 7000001,
+     "max": 8000000,
+     "values": {
+      "retrait-cash-point": 44100,
+      "transfert-om": 12500,
+      "transfert-om-appli-50": 6250,
+      "transfert-autres-reseaux": null,
+      "transfert-microfinances": 28000,
+      "izycash-non-abonne": 48000
+     }
+    },
+    {
+     "min": 8000001,
+     "max": 9000000,
+     "values": {
+      "retrait-cash-point": 49000,
+      "transfert-om": 14400,
+      "transfert-om-appli-50": 7200,
+      "transfert-autres-reseaux": null,
+      "transfert-microfinances": 32000,
+      "izycash-non-abonne": 53000
+     }
+    },
+    {
+     "min": 9000001,
+     "max": 10000000,
+     "values": {
+      "retrait-cash-point": 53900,
+      "transfert-om": 15700,
+      "transfert-om-appli-50": 7850,
+      "transfert-autres-reseaux": null,
+      "transfert-microfinances": 37000,
+      "izycash-non-abonne": 58000
+     }
+    }
+   ]
+  },
+  "Airtel": {
+   "sheet": "Airtel Money",
+   "services": [
+    {
+     "key": "depot-proximite",
+     "label": "Dépôt Proximité",
+     "type": "DÉPÔT"
+    },
+    {
+     "key": "depot-distance",
+     "label": "Dépôt Distance",
+     "type": "DÉPÔT"
+    },
+    {
+     "key": "transfert-abonnes",
+     "label": "Transfert Abonnés",
+     "type": "Transfert"
+    },
+    {
+     "key": "transfert-autres-operateurs",
+     "label": "Transfert Autres Opérateurs",
+     "type": "Transfert"
+    },
+    {
+     "key": "retrait-abonne",
+     "label": "Retrait Abonné",
+     "type": "Retrait"
+    },
+    {
+     "key": "retrait-non-abonne",
+     "label": "Retrait Non-Abonné",
+     "type": "Retrait"
+    },
+    {
+     "key": "am-banque",
+     "label": "AM -> Banque",
+     "type": "Transfert"
+    },
+    {
+     "key": "banque-am",
+     "label": "Banque -> AM",
+     "type": "DÉPÔT"
+    }
+   ],
+   "roles": {
+    "transfer": "transfert-abonnes",
+    "appli": null,
+    "retrait": "retrait-abonne"
+   },
+   "computed": [
+    {
+     "label": "Transfert à Distance (Borne Haute)",
+     "formula": null
+    },
+    {
+     "label": "Maka Tsy Banga à Distance (Borne Haute)",
+     "formula": null
+    }
+   ],
+   "rows": [
+    {
+     "min": 100,
+     "max": 1000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 65,
+      "transfert-abonnes": 65,
+      "transfert-autres-operateurs": 100,
+      "retrait-abonne": 100,
+      "retrait-non-abonne": null,
+      "am-banque": 175,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 1001,
+     "max": 5000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 65,
+      "transfert-abonnes": 65,
+      "transfert-autres-operateurs": 120,
+      "retrait-abonne": 150,
+      "retrait-non-abonne": null,
+      "am-banque": 175,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 5001,
+     "max": 10000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 150,
+      "transfert-abonnes": 150,
+      "transfert-autres-operateurs": 230,
+      "retrait-abonne": 275,
+      "retrait-non-abonne": 1000,
+      "am-banque": 480,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 10001,
+     "max": 20000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 250,
+      "transfert-abonnes": 250,
+      "transfert-autres-operateurs": 400,
+      "retrait-abonne": 550,
+      "retrait-non-abonne": 1500,
+      "am-banque": 650,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 20001,
+     "max": 25000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 250,
+      "transfert-abonnes": 250,
+      "transfert-autres-operateurs": 400,
+      "retrait-abonne": 650,
+      "retrait-non-abonne": 1800,
+      "am-banque": 700,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 25001,
+     "max": 30000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 500,
+      "transfert-abonnes": 500,
+      "transfert-autres-operateurs": 700,
+      "retrait-abonne": 1300,
+      "retrait-non-abonne": 3500,
+      "am-banque": 700,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 30001,
+     "max": 40000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 500,
+      "transfert-abonnes": 500,
+      "transfert-autres-operateurs": 700,
+      "retrait-abonne": 1300,
+      "retrait-non-abonne": 3500,
+      "am-banque": 1400,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 40001,
+     "max": 50000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 500,
+      "transfert-abonnes": 500,
+      "transfert-autres-operateurs": 700,
+      "retrait-abonne": 1300,
+      "retrait-non-abonne": 3500,
+      "am-banque": 1550,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 50001,
+     "max": 60000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 900,
+      "transfert-abonnes": 900,
+      "transfert-autres-operateurs": 1100,
+      "retrait-abonne": 1900,
+      "retrait-non-abonne": 4500,
+      "am-banque": 1550,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 60001,
+     "max": 80000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 1000,
+      "transfert-abonnes": 1000,
+      "transfert-autres-operateurs": 1100,
+      "retrait-abonne": 1900,
+      "retrait-non-abonne": 4500,
+      "am-banque": 2000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 80001,
+     "max": 100000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 1000,
+      "transfert-abonnes": 1000,
+      "transfert-autres-operateurs": 1100,
+      "retrait-abonne": 1900,
+      "retrait-non-abonne": 4500,
+      "am-banque": 2000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 100001,
+     "max": 250000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 1900,
+      "transfert-abonnes": 1900,
+      "transfert-autres-operateurs": 2200,
+      "retrait-abonne": 3400,
+      "retrait-non-abonne": 9500,
+      "am-banque": 3100,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 250001,
+     "max": 500000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 1900,
+      "transfert-abonnes": 1900,
+      "transfert-autres-operateurs": 2200,
+      "retrait-abonne": 4700,
+      "retrait-non-abonne": 12500,
+      "am-banque": 3375,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 500001,
+     "max": 1000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 3200,
+      "transfert-abonnes": 3200,
+      "transfert-autres-operateurs": 4400,
+      "retrait-abonne": 8800,
+      "retrait-non-abonne": 17000,
+      "am-banque": 8000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 1000001,
+     "max": 2000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 3800,
+      "transfert-abonnes": 3800,
+      "transfert-autres-operateurs": 6500,
+      "retrait-abonne": 14700,
+      "retrait-non-abonne": 29000,
+      "am-banque": 17000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 2000001,
+     "max": 3000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": 5000,
+      "transfert-abonnes": 5000,
+      "transfert-autres-operateurs": 8500,
+      "retrait-abonne": 19600,
+      "retrait-non-abonne": 37500,
+      "am-banque": 19500,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 3000001,
+     "max": 4000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 6000,
+      "transfert-autres-operateurs": 10000,
+      "retrait-abonne": 24500,
+      "retrait-non-abonne": 47500,
+      "am-banque": 24000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 4000001,
+     "max": 5000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 7000,
+      "transfert-autres-operateurs": 10000,
+      "retrait-abonne": 29400,
+      "retrait-non-abonne": 55000,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 5000001,
+     "max": 6000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 9000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": 34300,
+      "retrait-non-abonne": null,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 6000001,
+     "max": 7000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 10000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": 39200,
+      "retrait-non-abonne": null,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 7000001,
+     "max": 8000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 12000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": 44100,
+      "retrait-non-abonne": null,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 8000001,
+     "max": 9000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 14000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": 49000,
+      "retrait-non-abonne": null,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 9000001,
+     "max": 10000000,
+     "values": {
+      "depot-proximite": 0,
+      "depot-distance": null,
+      "transfert-abonnes": 15000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": 51900,
+      "retrait-non-abonne": null,
+      "am-banque": 25000,
+      "banque-am": 0
+     }
+    },
+    {
+     "min": 10000001,
+     "max": 11000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 17000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 11000001,
+     "max": 12000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 17000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 12000001,
+     "max": 13000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 17000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 13000001,
+     "max": 14000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 14000001,
+     "max": 15000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 15000001,
+     "max": 16000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 16000001,
+     "max": 17000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 17000001,
+     "max": 18000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 18000001,
+     "max": 19000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    },
+    {
+     "min": 19000001,
+     "max": 20000000,
+     "values": {
+      "depot-proximite": null,
+      "depot-distance": null,
+      "transfert-abonnes": 20000,
+      "transfert-autres-operateurs": null,
+      "retrait-abonne": null,
+      "retrait-non-abonne": null,
+      "am-banque": null,
+      "banque-am": null
+     }
+    }
+   ]
+  }
+ },
+ "warnings": [],
+ "notes": [
+  "Feuille « Bornes Hautes (Simulateur) » : synthèse de contrôle, non importée — ses calculs sont refaits par le simulateur."
+ ],
+ "sheets": 4
+}
