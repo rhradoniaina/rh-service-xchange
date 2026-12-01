@@ -1,0 +1,45 @@
+RH SERVICE X-CHANGE — application Windows (version 1.7.0)
+=========================================================
+
+UTILISATION
+-----------
+Double-cliquez sur l'icône « RH SERVICE X-CHANGE » du Bureau (ou du menu Démarrer).
+L'application s'ouvre dans votre navigateur (Chrome, Edge, Firefox ou Brave) à l'adresse :
+
+    http://localhost:8001/index.html
+
+Tous les navigateurs de cet ordinateur voient les mêmes données. La connexion est
+mémorisée 15 jours dans chaque navigateur.
+
+Le serveur local tourne en arrière-plan, sans fenêtre. Pour l'arrêter :
+menu Démarrer → RH SERVICE X-CHANGE → « Arrêter le serveur local ».
+
+DONNÉES ET SAUVEGARDE
+---------------------
+Les données (caisses, registres, comptes, messages, journal d'audit) sont dans :
+
+    %LOCALAPPDATA%\RH SERVICE X-CHANGE\data
+
+(menu Démarrer → RH SERVICE X-CHANGE → « Dossier des données »).
+Sauvegardez ce dossier régulièrement (clé USB), ou utilisez l'export ZIP du Panneau Admin.
+
+Coupure de courant (JIRAMA) : chaque saisie est écrite sur le disque avant d'être confirmée.
+Au redémarrage de l'ordinateur, le serveur se relance tout seul (si vous avez accepté le
+démarrage automatique) et tout est retrouvé.
+
+RÉGLAGES (facultatif)
+---------------------
+Le fichier rhx-config.json, dans le dossier d'installation, permet de changer :
+  - "port" : 8001 par défaut ;
+  - "data" : le dossier des données (par exemple "C:\\HERITIANA\\data").
+Arrêtez le serveur avant de le modifier.
+
+DÉSINSTALLATION
+---------------
+Paramètres Windows → Applications → RH SERVICE X-CHANGE → Désinstaller
+(ou menu Démarrer → « Désinstaller RH SERVICE X-CHANGE »).
+Les données sont CONSERVÉES : une réinstallation les retrouve.
+
+CONFIGURATION REQUISE
+---------------------
+Windows 10 ou 11, 64 bits. Aucun autre logiciel (ni Python, ni Internet).

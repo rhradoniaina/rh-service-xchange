@@ -1,0 +1,29 @@
+{
+  "name": "rh-service-xchange",
+  "private": true,
+  "version": "1.8.0",
+  "description": "RH SERVICE X-CHANGE — gestion de caisse espèces & Mobile Money, pointage et messagerie interne. 100 % local, sauvegarde anti-coupure.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs --dev",
+    "build:local": "node scripts/build.mjs",
+    "build": "node scripts/build.mjs --server",
+    "build:all": "node scripts/build.mjs && node scripts/build.mjs --server",
+    "test": "node --test",
+    "tarifs": "node scripts/import-tarifs.mjs",
+    "build:windows": "node scripts/build-windows.mjs",
+    "test:server-go": "cd desktop && go build -o ../.dev/rhx-server ./cmd/app && cd .. && RHX_SERVER_BIN=.dev/rhx-server node --test tests/server.test.js"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "license": "UNLICENSED",
+  "author": "RH SERVICE X-CHANGE",
+  "engines": {
+    "node": ">=20"
+  }
+}
